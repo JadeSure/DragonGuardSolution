@@ -1,0 +1,221 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "retry": "Retry",
+    "contact": "Contact Us",
+    "viewMore": "Learn More",
+    "getStarted": "Get Started",
+    "bookConsult": "Book Free Consultation",
+    "viewClients": "View Clients",
+    "submit": "Submit",
+    "sending": "Sending...",
+    "close": "Close"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "cases": "Cases",
+    "about": "About",
+    "contact": "Contact",
+    "clients": "Clients",
+    "process": "Process",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "AI + AWS, delivered fast and cost-effective for SMBs",
+    "subtitle": "Ship essential features and integrations without heavy platforms or pricey subscriptions.",
+    "cta": "Book Free Consultation",
+    "ctaSecondary": "View Clients"
+  },
+  "clients": {
+    "title": "Trusted by Growing Businesses",
+    "subtitle": "More clients joining continuously",
+    "ehltax": "EHL Tax Accounting",
+    "lumosclean": "Lumos Clean Services",
+    "jackystyle": "Jacky Style Design"
+  },
+  "valueProps": {
+    "title": "Why Choose dragonguard solutions",
+    "subtitle": "IT solutions designed for Australian SMBs",
+    "faster": {
+      "title": "Faster Delivery",
+      "description": "Standardized scaffolding and reusable components, results in 2 weeks"
+    },
+    "cheaper": {
+      "title": "Lower Total Cost",
+      "description": "Minimum TCO approach, eliminate unnecessary subscription waste"
+    },
+    "focused": {
+      "title": "Focus on Essentials",
+      "description": "Deliver 80% business value with 20% budget"
+    },
+    "maintainable": {
+      "title": "Maintainable/Replaceable",
+      "description": "Well-documented, avoid vendor lock-in"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Tailored technology solutions for small and medium businesses",
+    "development": {
+      "title": "Lightweight Feature Development",
+      "description": "Website modules, internal tools, booking systems, reporting features",
+      "deliverables": "Deliverables: Deployable code, technical documentation, user guides",
+      "timeline": "Timeline: 2-4 weeks",
+      "metrics": "Success metrics: Feature completeness, performance indicators, user satisfaction"
+    },
+    "integration": {
+      "title": "System & API Integration",
+      "description": "Payment gateways, CRM integration, inventory management, accounting systems, invoice automation",
+      "deliverables": "Deliverables: Integration interfaces, data synchronization, error handling mechanisms",
+      "timeline": "Timeline: 2-6 weeks",
+      "metrics": "Success metrics: Data accuracy, sync efficiency, system stability"
+    },
+    "ai": {
+      "title": "Cost-Friendly AI",
+      "description": "FAQ smart assistants, customer service routing, document summarization, small RAG systems",
+      "deliverables": "Deliverables: AI model deployment, management interface, performance monitoring",
+      "timeline": "Timeline: 3-6 weeks",
+      "metrics": "Success metrics: Response accuracy, user satisfaction, cost savings"
+    },
+    "optimization": {
+      "title": "Subscription & Stack Optimization",
+      "description": "Streamline SaaS subscriptions, replace expensive tools, optimize cost structure",
+      "deliverables": "Deliverables: Optimization plan, migration strategy, training materials",
+      "timeline": "Timeline: 1-3 weeks",
+      "metrics": "Success metrics: Cost savings ratio, workflow efficiency, team adaptation"
+    }
+  },
+  "cases": {
+    "title": "Success Stories",
+    "subtitle": "Real projects, actual results",
+    "case1": {
+      "title": "Accounting Firm Website Upgrade",
+      "description": "Built form routing + booking system + lead tracking for EHL Tax",
+      "result": "Lead conversion +28%, delivered in 2 weeks",
+      "tags": ["Website Upgrade", "Form System", "Lead Management"]
+    },
+    "case2": {
+      "title": "Local Service Provider Integration",
+      "description": "Integrated payment/CRM/invoicing systems for Lumos Clean",
+      "result": "SaaS costs -30%, reconciliation time -60%",
+      "tags": ["System Integration", "Cost Optimization", "Process Automation"]
+    },
+    "case3": {
+      "title": "FAQ Smart Assistant",
+      "description": "Deployed small RAG + human review workflow for client",
+      "result": "First response time -40%, satisfaction +15%",
+      "tags": ["AI Assistant", "Customer Service", "Automation"]
+    }
+  },
+  "process": {
+    "title": "Our Process",
+    "subtitle": "Transparent, efficient, controlled delivery",
+    "discover": {
+      "title": "Discovery/Diagnosis",
+      "description": "Deep dive into business requirements, identify technical pain points",
+      "duration": "3-5 days"
+    },
+    "solution": {
+      "title": "Solution Design",
+      "description": "Develop technical approach, assess costs and benefits",
+      "duration": "2-3 days"
+    },
+    "poc": {
+      "title": "Quick PoC",
+      "description": "Build prototype to validate solution feasibility",
+      "duration": "3-7 days"
+    },
+    "delivery": {
+      "title": "Delivery/Iteration",
+      "description": "Agile development, regular delivery of working features",
+      "duration": "1-4 weeks"
+    },
+    "support": {
+      "title": "Light Ops/Support",
+      "description": "Provide necessary maintenance and technical support",
+      "duration": "Ongoing"
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Common questions about our services",
+    "q1": {
+      "question": "Can you work with existing websites/systems?",
+      "answer": "Yes. We prioritize upgrading and integrating existing systems to control scope and costs, avoiding duplicate investments."
+    },
+    "q2": {
+      "question": "Is AI worth it for small businesses?",
+      "answer": "Yes, but focus on high-ROI scenarios: FAQ automation, customer service routing, text automation. Avoid over-investment."
+    },
+    "q3": {
+      "question": "How long does delivery take?",
+      "answer": "Standard projects: 2-4 weeks. Complex system integrations may take 4-6 weeks, depending on feature complexity."
+    },
+    "q4": {
+      "question": "How do you estimate costs?",
+      "answer": "We offer fixed-price packages or hourly billing. All subscription projects include TCO evaluation to ensure value."
+    },
+    "q5": {
+      "question": "How do you ensure data privacy?",
+      "answer": "Strict compliance with Australian privacy regulations, minimal data collection, anonymized logging, ensuring data security."
+    },
+    "q6": {
+      "question": "Do you provide support after project completion?",
+      "answer": "We provide 3 months free maintenance, followed by optional on-demand support or annual maintenance contracts."
+    }
+  },
+  "cta": {
+    "title": "Ready to Start Your Project?",
+    "subtitle": "Book a free consultation to discuss your requirements",
+    "button": "Book Consultation Now",
+    "contact": "Or contact us directly"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Tell us about your requirements, we'll get back to you soon",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "company": "Company/Website",
+      "message": "Requirements",
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "Enter your email",
+      "companyPlaceholder": "Enter company name or website (optional)",
+      "messagePlaceholder": "Please describe your requirements and expectations...",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "success": "Message sent successfully! We'll get back to you soon.",
+      "error": "Failed to send. Please try again later.",
+      "required": "This field is required",
+      "invalidEmail": "Please enter a valid email address"
+    }
+  },
+  "footer": {
+    "company": "dragonguard solutions",
+    "tagline": "Faster, cost-effective IT solutions for Australian SMBs",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "navigation": {
+      "services": "Services",
+      "cases": "Cases",
+      "contact": "Contact"
+    },
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "contact": {
+      "email": "tremedous.shawn.wang@outlook.com",
+      "linkedin": "LinkedIn"
+    },
+    "copyright": "© 2024 dragonguard solutions. All rights reserved."
+  },
+  "meta": {
+    "title": "dragonguard solutions - AI + AWS Integration Experts for Australian SMBs",
+    "description": "Faster, cost-effective IT solutions for Australian SMBs. Specializing in website upgrades, system integration, AI assistants, subscription optimization. 2-week delivery, cost optimization, no vendor lock-in.",
+    "keywords": "SMB IT consulting Australia,AI assistant,system integration,low-cost website upgrade,subscription cost optimization"
+  }
+}
